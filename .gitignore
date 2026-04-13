@@ -1,0 +1,7 @@
+.venv
+yolov8n.pt
+best.pt
+best14k.pt
+incident_logs.csv
+__pycache__/
+emergency_alert.jpg
